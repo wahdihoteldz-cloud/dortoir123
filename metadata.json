@@ -1,0 +1,12 @@
+{
+  "name": "dortoir pro 223",
+  "description": "نظام إدارة وتسكين نزلاء المرقد المطور مع مخطط غرف دائري تفاعلي وسجل النزلاء والتحكم بالاستيعاب.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
